@@ -1,0 +1,16 @@
+# Сборка Java
+out/
+*.class
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Локальные настройки IntelliJ IDEA и macOS
+.idea/
+*.iml
+.DS_Store
+
+# Локальная база SQLite и служебные файлы
+/database/club.db
+/database/club.db-*
