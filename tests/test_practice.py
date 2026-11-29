@@ -9,8 +9,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 PROJECT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(PROJECT / "python"))
-from club import team_report
+# Добавляем корень проекта для прямого запуска файла тестов.
+sys.path.insert(0, str(PROJECT))
+from python.club import team_report
 
 
 class PythonAttendanceTests(unittest.TestCase):
